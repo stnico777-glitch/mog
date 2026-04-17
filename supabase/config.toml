@@ -1,0 +1,6 @@
+# Supabase CLI / local tooling. Linked project ref matches Dashboard.
+project_id = "bzdddquxctmymactnwja"
+
+[functions.generate-routine]
+# Anon + authenticated JWTs are accepted; the app invokes with the Supabase anon key when logged out.
+verify_jwt = true
