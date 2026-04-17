@@ -8,9 +8,10 @@ function envStr(key: string): string | undefined {
   return typeof v === 'string' && v.trim() ? v.trim() : undefined;
 }
 
-const DEFAULT_PRIVACY = 'https://www.soulpace.app/privacy';
-const DEFAULT_TERMS = 'https://www.soulpace.app/terms';
-const DEFAULT_SUPPORT = 'https://www.soulpace.app/support';
+/** Hosted from `docs/legal` on Vercel (project: legal). Override when using a custom domain. */
+const DEFAULT_PRIVACY = 'https://legal-iota-nine.vercel.app/privacy';
+const DEFAULT_TERMS = 'https://legal-iota-nine.vercel.app/terms';
+const DEFAULT_SUPPORT = 'https://legal-iota-nine.vercel.app/support';
 
 export const PRIVACY_POLICY_URL = envStr('EXPO_PUBLIC_PRIVACY_POLICY_URL') ?? DEFAULT_PRIVACY;
 export const TERMS_URL = envStr('EXPO_PUBLIC_TERMS_URL') ?? DEFAULT_TERMS;
